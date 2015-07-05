@@ -1,5 +1,3 @@
-# Debugging and logging
-
 Spiral framework uses two different libraries to make error reporting and debugging. First one is [winston](https://github.com/winstonjs/winston) which is used for error reporting. Second one is [debug](https://github.com/visionmedia/debug) which is used for debugging.
 
 ## Application phases
