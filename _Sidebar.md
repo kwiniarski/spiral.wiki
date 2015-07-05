@@ -1,5 +1,4 @@
-1. Concepts
-2. Requirements
-3. [Installation](../Installation)
-4. Usage example
-5. Issues
+1. [Installation](../Installation)
+2. [Debugging and logging](../Debugging and logging)
+3. [Resources](../Resources)
+4. [Policies](../Policies)
